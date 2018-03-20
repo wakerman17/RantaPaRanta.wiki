@@ -1,1 +1,2 @@
 # Welcome to the RantaPaRanta wiki!
+Vision: [https://github.com/wakerman17/RantaPaRanta/wiki/1-Vision](https://github.com/wakerman17/RantaPaRanta/wiki/1-Vision)
